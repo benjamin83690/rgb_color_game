@@ -1,0 +1,101 @@
+body {
+    background-color: #232323;
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.square {
+    width: 30%;
+    padding-bottom: 30%;
+    float: left;
+    margin: 1.66%;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background 0.5s;
+    -webkit-transition: background 0.5s;
+    -moz-transition: background 0.5s;
+    /* border: solid 1.5px white; */
+}
+
+#container {
+    margin: 0 auto;
+    max-width: 600px;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    margin: 0;
+    font-weight: normal;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.header {
+    height: 150px;
+    background: rgb(58, 76, 156);
+    padding: 1.5rem;
+}
+
+.indication {
+    margin-bottom: 40px;
+    background: #fff;
+    height: 40px;
+    text-align: center;
+    color: #000;
+}
+
+.selected {
+    background-color: rgb(58, 76, 156);
+    color: #fff;
+}
+
+#colorDisplay {
+    font-size: 2em;
+}
+
+button {
+    border: none;
+    background: none;
+    text-transform: uppercase;
+    height: 100%;
+    font-weight: bold;
+    outline: none;
+    letter-spacing: 1px;
+    color: rgb(58, 76, 156);
+    font-size: inherit;
+    transition: all 0.4s;
+    font-family: 'Montserrat', sans-serif;
+}
+
+#easyBtn {
+    width: 70px;
+    cursor: pointer;
+}
+
+#hardBtn {
+    width: 70px;
+    cursor: pointer;
+}
+
+#reset {
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(58, 76, 156);
+    color: white;
+}
+
+#message {
+    display: inline-block;
+    width: 20%;
+    font-weight: bold;
+    color: rgb(58, 76, 156);
+    text-transform: uppercase;
+}
+
+.invisible {
+    display: none;
+}
